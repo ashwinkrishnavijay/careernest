@@ -8,9 +8,9 @@ CareerNest is a full-stack job portal web application that connects job seekers 
 
 - **Project:** CareerNest (SDEP2)
 - **GitHub Repository:** https://github.com/ashwinkrishnavijay/careernest
-- **Backend Deployed URL:** https://careernest-backend.onrender.com
-- **API Documentation (Swagger UI):** https://careernest-backend.onrender.com/swagger-ui.html
-- **Frontend Deployed URL:** https://careernest-app.vercel.app
+- **Backend Deployed URL:** https://careernest-g39b.onrender.com/api
+- **API Documentation (Swagger UI):** https://careernest-g39b.onrender.com/swagger-ui.html
+- **Frontend Deployed URL:** https://careernest-pi.vercel.app
 
 ---
 
@@ -161,7 +161,7 @@ The frontend starts at `http://localhost:5173`.
    - `PORT`: `8080`
    - `MONGODB_URI`: `<Your MongoDB Atlas connection string>`
    - `JWT_SECRET`: `<A random 256-bit string>`
-   - `CORS_ALLOWED_ORIGINS`: `*` (or your frontend domain)
+   - `CORS_ALLOWED_ORIGINS`: `https://careernest-pi.vercel.app` (use your exact frontend origin, not a wildcard)
    - `TWILIO_ENABLED`: `false` (set to `true` if supplying Twilio SID & Token)
 4. Deploy the service.
 
